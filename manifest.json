@@ -1,0 +1,24 @@
+{
+  "name": "Privadox Secure Vault",
+  "short_name": "Privadox",
+  "description": "Encrypted offline notes and local file manager",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0a84ff",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='38' fill='%230a84ff'/%3E%3Cpath d='M48 144V48h68l28 28v68H48zm18-18h60V84h-24V60H66v66z' fill='white'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230a84ff'/%3E%3Cpath d='M128 384V128h181l75 75v181H128zm48-48h160V224h-64v-64H176v176z' fill='white'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
